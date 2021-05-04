@@ -79,10 +79,13 @@ Note: This section covers Simple output mode. Advanced output mode gives you fur
 
 ![OBS Settings Hotkeys Window](https://i.imgur.com/6FJyoNC.png)
 
-Here you can set hotkeys that do a variety of things. Some examples:
+Hotkeys can play an integral part in improving the fluidity between scene transitions in live streaming, as well as help stream line the video recording process. Here you can set hotkeys that do a variety of things. Some examples:
 - Start/Stop Streaming/Recording
+- Pause/Unpause Recording
+- Enable/Disable Preview
 - Hide/Show Sources
 - Switch to a specific Scene
+- Mute/Unmute
 - Push-to-talk/Push-to-mute
 - Capture active window for Game Capture
 - Start/Stop/Save Replay Buffer
