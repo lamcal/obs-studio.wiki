@@ -41,13 +41,22 @@ Overall, most settings will be fairly self-explanatory. This will not cover ever
 
 ### Output
 
-![OBS Settings Output Window](https://i.imgur.com/DJvI1AU.png)
+![OBS Settings Output Window](https://i.imgur.com/mpKkdkH.png)
 
-Note: This section covers Simple output mode. Advanced output mode gives you further options to configure your Stream and Recording independently if you want to. We will not be covering advanced options in this guide (see links at the end). Generally, unless you know why you need to change it, the default options are recommended.
+Note: This section will cover the Advanced output mode which provides options to further configure both Streaming and Recording output settings independently.
 
-#### For Streaming:
-- Set your Video Bitrate. This changes according to your upload speed and the limitations of the service you use (for example, 6000kbps max for Twitch.tv)
-- Set your Audio Bitrate. Around 160kbps for streaming, or lower if you have a low upload speed
+#### For Streaming (x264):
+- Encoder is defaulted to x264, this is generally recommended if your machine's processor is strong (multiple cores, multiple threads) alternatively if your machine contains a newer Nvidia graphics card (around GTX 1660+) it is recommended to use the NVIDIA NVENC H.264(new) encoder.
+- Rescale Output 
+- Rate Control is recommended to be either Constant Bit Rate (CBR) for more consistent streaming at the slight expense of quality. Alternatively Variable Bit Rate (VBR) can be used for higher quality but at the possible expense of consistency.
+- Set your Video Bitrate. This changes according to your upload speed and the limitations of the service you use (for example, 6000kbps max for Twitch.tv) It is recommended to maintain a value within the range of 2500kbps - 6000kpbs for a balance of quality and accessibility (~4000 kbps is a good bitrate for 720p 60fps).
+- CPU Usage Preset should be adjusted depending on CPU usage during streaming. For CPU intensive games (For example Minecraft) it is recommended to set the preset 'higher' (such as veryfast) to ensure CPU usage can be allocated to the game rather than the stream. It is recommended to start with the veryfast preset, generally if the stream is choppy, move the preset 'higher' otherwise you can test moving the preset as 'low' as possible before stream quality is compromised.
+
+#### For Streaming (NVIDIA NVENC H.264(new)):
+- Rate Control is recommended to be either Constant Bit Rate (CBR) for more consistent streaming at the slight expense of quality. Alternatively Variable Bit Rate (VBR) can be used for higher quality but at the possible expense of consistency.
+- Set your Video Bitrate. This changes according to your upload speed and the limitations of the service you use (for example, 6000kbps max for Twitch.tv) It is recommended to maintain a value within the range of 2500kbps - 6000kpbs for a balance of quality and accessibility (~4000 kbps is a good bitrate for 720p 60fps).
+- Keyframe Interval can be recommended to 2 for platforms such as Twitch.tv, otherwise 0 can be used by default.
+- Preset is recommended to leave as Quality.
 
 #### For Recording:
 - Set your Recording Path
