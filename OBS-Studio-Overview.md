@@ -47,7 +47,7 @@ Note: This section will cover the Advanced output mode which provides options to
 
 #### For Streaming (x264):
 - Encoder is defaulted to x264, this is generally recommended if your machine's processor is strong (multiple cores, multiple threads) alternatively if your machine contains a newer Nvidia graphics card (around GTX 1660+) it is recommended to use the NVIDIA NVENC H.264(new) encoder.
-- Rescale Output 
+- Rescale Output should be set to the desired resolution that viewers would see when watching the stream. By default the output will match the display resolution but it can be scaled down if desired. 1280x720 is recommended as a middle ground between quality and accessibility.
 - Rate Control is recommended to be either Constant Bit Rate (CBR) for more consistent streaming at the slight expense of quality. Alternatively Variable Bit Rate (VBR) can be used for higher quality but at the possible expense of consistency.
 - Set your Video Bitrate. This changes according to your upload speed and the limitations of the service you use (for example, 6000kbps max for Twitch.tv) It is recommended to maintain a value within the range of 2500kbps - 6000kpbs for a balance of quality and accessibility (~4000 kbps is a good bitrate for 720p 60fps).
 - CPU Usage Preset should be adjusted depending on CPU usage during streaming. For CPU intensive games (For example Minecraft) it is recommended to set the preset 'higher' (such as veryfast) to ensure CPU usage can be allocated to the game rather than the stream. It is recommended to start with the veryfast preset, generally if the stream is choppy, move the preset 'higher' otherwise you can test moving the preset as 'low' as possible before stream quality is compromised.
