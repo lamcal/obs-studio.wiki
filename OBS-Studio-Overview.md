@@ -17,7 +17,7 @@ The 4-step Quickstart guide has been moved to [[OBS Studio Quickstart]]. Use it 
 
 ***
 
-## SettingsTEST
+## Settings
 
 ![OBS Settings Window](https://i.imgur.com/52Hu5NI.png)
 
