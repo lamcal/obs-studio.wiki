@@ -83,6 +83,7 @@ Note: This section will cover the Advanced output mode which provides options to
   - This is the amount of space you have to fit your sources. You usually want this to match your monitor display resolution, or if you are playing games, the game resolution. Default is your primary monitor.
 - Output (Scaled) Resolution should be the Stream Output Resolution (720p, 480p, etc)
   - This is the resolution that the stream/recording will output at, using the selected downscale filter. If you have 1080p sources, but want to stream at 720p, this is where you would set that.
+- Downscale Filter is recommended to test the different options to see which filter is preferable (for example Lanczos (Sharpened scaling, 36 samples) provides a very sharp image as opposed to Bilinear (Fastest, but blurry if scaling)).
 - Common FPS Value should match your desired output FPS (30/60 for example)
   - Note that 60-fps streaming can be very taxing on your system compared to 30-fps. Test ahead of time and ensure your system has enough resources available.
 
