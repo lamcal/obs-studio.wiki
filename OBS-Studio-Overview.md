@@ -43,7 +43,7 @@ Overall, most settings will be fairly self-explanatory. This will not cover ever
 
 ![OBS Settings Output Window](https://i.imgur.com/mpKkdkH.png)
 
-Note: This section will cover the Advanced output mode which provides options to further configure both Streaming and Recording output settings independently.
+Note: This section will cover the Advanced output mode which provides options to further configure both Streaming and Recording output settings independently. Twitch.tv provides a useful [guideline](https://stream.twitch.tv/encoding/) of recommended settings for desired streaming output as well.
 
 #### For Streaming (x264):
 - Encoder is defaulted to x264, this is generally recommended if your machine's processor is strong (multiple cores, multiple threads) alternatively if your machine contains a newer Nvidia graphics card (around GTX 1660+) it is recommended to use the NVIDIA NVENC H.264(new) encoder.
