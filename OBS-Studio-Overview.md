@@ -36,7 +36,8 @@ Overall, most settings will be fairly self-explanatory. This will not cover ever
 
 - Select one of the included Services (Check "Show all services" to see the full list in the dropdown) or set Custom Streaming Server
 - Select the server (or enter its URL for Custom Streaming Servers)
-- Enter your Streamkey
+- Enter your Stream Key (this can generally be found in the settings of your corresponding streaming platform)
+- Connect Account (an alternative to using a stream key, this will allow OBS to automatically link the Stream Key)
 
 ### Output
 
