@@ -69,8 +69,9 @@ Note: This section will cover the Advanced output mode which provides options to
 
 ![OBS Settings Audio Window](https://i.imgur.com/u4jnzjk.png)
 
-- Change the Sampling Rate
-- Select up to two Desktop Audio Devices
+- Change the Sampling Rate, it is recommended to use a sampling rate of 48khz
+- Channels is recommended to be left as Stereo
+- Select up to two Desktop Audio Devices (if Default is selected, this will allow the stream to pick up audio such as music or videos being played through your desktop). A second desktop audio can be useful if using a [Virtual Audio Cable](https://en.wikipedia.org/wiki/Virtual_Audio_Cable), this will allow for routing of an audio channel separate to game audio (for example this can allow for music to be played to the stream only such that you don't hear it as well).
 - Select up to three Microphone/Auxiliary Devices
 - Enable Push-to-mute or Push-to-talk for each device (keys configured in the Hotkeys section)
 
